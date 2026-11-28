@@ -2,6 +2,10 @@
 
 <img width="100%" src="https://raw.githubusercontent.com/frolovlife/frolovlife/refs/heads/main/assets/projects/gamepadviewer-skins/social-preview_gamepadviewer-skins.png">
 
+<p align="center"><b>English</b> · <a href="README.ru-RU.md">Русский</a></p>
+
+---
+
 These are custom skins of various controllers (retro and some new) for [GamepadViewer](https://gamepadviewer.com/). You can use them to display the buttons that are being pressed on your stream as an overlay.
 
 All skin images have passed SVG 1.1 markup validation.
