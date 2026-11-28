@@ -2,6 +2,10 @@
 
 <img width="100%" src="https://raw.githubusercontent.com/frolovlife/frolovlife/refs/heads/main/assets/projects/gamepadviewer-skins/social-preview_gamepadviewer-skins.png">
 
+<p align="center"><a href="README.md">English</a> · <b>Русский</b></p>
+
+---
+
 Кастомные скины различных контроллеров (ретро и некоторых новых) для сервиса [GamepadViewer](https://gamepadviewer.com/). Используй их для отображения нажатий кнопок контроллера на своих стримах.
 
 Все скины прошли валидацию SVG 1.1.
