@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://raw.githubusercontent.com/frolovlife/frolovlife/refs/heads/main/assets/projects/gamepadviewer-skins/social-preview_gamepadviewer-skins.png">
 
-<p align="center"><b>English</b> · <a href="README.ru-RU.md">Русский</a></p>
+<p align="center"><b>🇺🇸 English</b> · <a href="README.ru-RU.md">🇷🇺 Русский</a></p>
 
 ---
 
