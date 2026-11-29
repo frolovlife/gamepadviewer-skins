@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://raw.githubusercontent.com/frolovlife/frolovlife/refs/heads/main/assets/projects/gamepadviewer-skins/social-preview_gamepadviewer-skins.png">
 
-<p align="center"><a href="https://github.com/frolovlife/gamepadviewer-skins#retro-gamepad-skins-for-gamepadviewer">English</a> · <b>Русский</b></p>
+<p align="center"><a href="https://github.com/frolovlife/gamepadviewer-skins#retro-gamepad-skins-for-gamepadviewer">🇺🇸 English</a> · <b>🇷🇺 Русский</b></p>
 
 ---
 
